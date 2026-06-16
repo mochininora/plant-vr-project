@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VR Pulse Arena</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game-canvas" aria-label="VR Pulse Arena game view"></canvas>
+
+      <div class="hud" aria-live="polite">
+        <div class="stat">
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Time</span>
+          <strong id="time">45</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Streak</span>
+          <strong id="streak">0</strong>
+        </div>
+      </div>
+
+      <div id="reticle" aria-hidden="true"></div>
+
+      <section id="menu" class="menu" aria-label="Game menu">
+        <p class="eyebrow">WebXR mini game</p>
+        <h1>VR Pulse Arena</h1>
+        <p id="message" class="message">
+          Hit as many floating pulse cubes as you can before the timer runs out.
+        </p>
+        <div class="actions">
+          <button id="desktop-start" type="button">Play on screen</button>
+          <button id="vr-start" type="button">Enter VR</button>
+        </div>
+        <p class="hint">
+          Screen mode: aim with the pointer and click. VR mode: aim a controller
+          ray and press the trigger.
+        </p>
+      </section>
+    </main>
+
+    <script src="src/main.js"></script>
+  </body>
+</html>
